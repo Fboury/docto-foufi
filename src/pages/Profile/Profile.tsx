@@ -115,6 +115,7 @@ export const Profile: React.FC = () => {
       if (month === 12 && day === 1) recordBadge('couple_anniversary_injection', i.injected_at);
       if (month === 4 && day === 1) recordBadge('pacs_anniversary_injection', i.injected_at);
       if (month === 8 && day === 1) recordBadge('engagement_anniversary_injection', i.injected_at);
+      if (month === 10 && day === 18 && year === 2026) recordBadge('first_half_marathon_2026');
       if (month === 8 && day === 19) recordBadge('test', i.injected_at);
     });
 
